@@ -9,9 +9,9 @@ The study also explores the construction of multimodal biological maps to identi
 
 ## Authors
 
-- Marco Antonio Parra-Vilchis
-- Elivier Armando Reyes Dávila
-- Jesús Eduardo Morales Guzmán
+- Marco Antonio Parra Vilchis
+- Gildardo Sánchez Ante
+- Angélica Lizeth Sánchez López
 
 Tecnológico de Monterrey, Mexico.
 

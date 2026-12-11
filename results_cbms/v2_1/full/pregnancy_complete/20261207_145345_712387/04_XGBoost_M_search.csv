@@ -1,0 +1,13 @@
+config,inner_ap,seconds
+"{""max_depth"": 2, ""learning_rate"": 0.03, ""reg_lambda"": 1}",0.22976011664780374,0.6222242500007269
+"{""max_depth"": 2, ""learning_rate"": 0.03, ""reg_lambda"": 10}",0.22830153751318671,0.6282855000026757
+"{""max_depth"": 2, ""learning_rate"": 0.1, ""reg_lambda"": 1}",0.2230259938594581,0.6071914589992957
+"{""max_depth"": 2, ""learning_rate"": 0.1, ""reg_lambda"": 10}",0.2327876220782743,0.6207197909971001
+"{""max_depth"": 3, ""learning_rate"": 0.03, ""reg_lambda"": 1}",0.23345545156161504,0.8581910830034758
+"{""max_depth"": 3, ""learning_rate"": 0.03, ""reg_lambda"": 10}",0.22694070050261428,0.8902203749967157
+"{""max_depth"": 3, ""learning_rate"": 0.1, ""reg_lambda"": 1}",0.22996327734524533,0.8722854170046048
+"{""max_depth"": 3, ""learning_rate"": 0.1, ""reg_lambda"": 10}",0.2479815294213991,0.8816455420019338
+"{""max_depth"": 4, ""learning_rate"": 0.03, ""reg_lambda"": 1}",0.23284330117697058,1.1898705830026302
+"{""max_depth"": 4, ""learning_rate"": 0.03, ""reg_lambda"": 10}",0.23757853248255853,1.2631880420012749
+"{""max_depth"": 4, ""learning_rate"": 0.1, ""reg_lambda"": 1}",0.23663665873823422,1.1470933749951655
+"{""max_depth"": 4, ""learning_rate"": 0.1, ""reg_lambda"": 10}",0.24495271326995174,1.2461907909964793

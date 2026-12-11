@@ -1,0 +1,12 @@
+{
+  "candidate_edges": 76,
+  "grouped_hypotheses": 59,
+  "lineages": 22,
+  "fields": 14,
+  "primary_n": 3888,
+  "sensitivity_n": 3832,
+  "primary_supported": 35,
+  "all_four_supported": 33,
+  "imputation": false,
+  "independent_validation": false
+}

@@ -1,0 +1,24 @@
+{
+  "revision": "v2.1",
+  "pregnancy_sensitivity": true,
+  "mode": "FULL",
+  "participants": 3832,
+  "positive": 453,
+  "negative": 3379,
+  "outer_folds": 5,
+  "repeats": 5,
+  "inner_folds": 3,
+  "candidate_budget": 12,
+  "versions": {
+    "numpy": "2.3.4",
+    "pandas": "2.3.3",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.1",
+    "xgboost": "2.1.2",
+    "mofapy2": "0.7.5",
+    "torch": "2.15.0",
+    "h5py": "3.12.1"
+  },
+  "primary_contrast": "ElasticNet_QM minus ElasticNet_Q",
+  "imputation": false
+}
